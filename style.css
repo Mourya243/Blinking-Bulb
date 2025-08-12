@@ -1,0 +1,23 @@
+.main{
+    font-family: 'Times New Roman', Times, serif;
+}
+#onBtn{
+    background-color: black;
+    color: aliceblue;
+    border-radius: 35px;
+    width:70px;
+    height:45px;
+    margin-right: 30px;
+    
+}
+#offBtn{
+    background-color: black;
+    color: aliceblue;
+    border-radius: 35px;
+    width:70px;
+    height:45px;
+}
+.button{
+    justify-content: space-evenly;
+    margin: center;
+}
